@@ -1,0 +1,11 @@
+2026-12-23T01:12:11.100Z target=/tmp/plug-copy model=qwen2.5-coder-1.5b-instruct endpoint=http://127.0.0.1:8080/v1 cycleMinutes=1 totalHours=0.05
+2026-12-23T01:12:11.100Z checkpoint completedSteps=1 startedAt=2026-12-23T01:07:26.376Z
+2026-12-23T01:12:11.098Z === Night Clerk shift RESUMED from checkpoint ===
+2026-12-23T01:12:11.126Z === shift complete; morning report written to runs/morning-report.md ===
+2026-12-23T01:12:11.126Z # Morning Report — Night Clerk |  | Shift started: 2026-12-23T01:07:26.376Z | Cycles completed: 1 |  | ## What we fixed while you slept |  | - fixed broken link in README.md: guide/setup-guide.md -> docs/setup-guide.md | - documented env vars in .env.example: SAMPLE_API_KEY, SAMPLE_REGION | - added API doc stubs: startServer, formatGreeting, parsePort, slugify |  | ## What still needs a human
+--- killed (simulated crash) ---
+2026-12-23T01:12:17.134Z === Night Clerk shift RESUMED from checkpoint ===
+2026-12-23T01:12:17.135Z target=/tmp/plug-copy model=qwen2.5-coder-1.5b-instruct endpoint=http://127.0.0.1:8080/v1 cycleMinutes=1 totalHours=0.05
+2026-12-23T01:12:17.136Z checkpoint completedSteps=1 startedAt=2026-12-23T01:07:26.376Z
+2026-12-23T01:12:17.231Z === shift complete; morning report written to runs/morning-report.md ===
+2026-12-23T01:12:17.231Z # Morning Report — Night Clerk |  | Shift started: 2026-12-23T01:07:26.376Z | Cycles completed: 1 |  | ## What we fixed while you slept |  | - fixed broken link in README.md: guide/setup-guide.md -> docs/setup-guide.md | - documented env vars in .env.example: SAMPLE_API_KEY, SAMPLE_REGION | - added API doc stubs: startServer, formatGreeting, parsePort, slugify |  | ## What still needs a human

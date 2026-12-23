@@ -1,0 +1,9 @@
+node_modules/
+.local/
+.omega/
+.env
+*.log
+!runs/*.log
+runs/checkpoint.json
+runs/console.log
+docs-tirion-run.log
