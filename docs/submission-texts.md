@@ -4,7 +4,7 @@ Deadline 2026-12-24 02:29 Beijing. Form: https://www.wemakedevs.org/hackathons/n
 - Title: Night Clerk — Docs Drift Night Crew
 - Demo video: https://youtu.be/IBzxBYoy0Yc (unlisted, 169s)
 - GitHub: https://github.com/ValeriaWong/docs-drift-night-clerk
-- SonarQube: <pending Allen authenticator code>
+- SonarQube: https://sonarcloud.io/project/overview?id=ValeriaWong_docs-drift-night-clerk (gate Passed on main)
 - Run log: https://github.com/ValeriaWong/docs-drift-night-clerk/tree/main/runs
 - Radio: Good
 
