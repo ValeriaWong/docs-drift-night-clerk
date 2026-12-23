@@ -9,3 +9,4 @@ runs/console.log
 docs-tirion-run.log
 runs/llama-server*.log
 runs/console.log
+docs/demo-frames/
