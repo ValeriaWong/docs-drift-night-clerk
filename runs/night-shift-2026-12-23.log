@@ -33,3 +33,165 @@
 2026-12-23T01:13:45.143Z heartbeat elapsed=0.11h cyclesCompleted=1
 2026-12-23T01:14:45.253Z heartbeat elapsed=0.12h cyclesCompleted=1
 2026-12-23T01:15:45.293Z heartbeat elapsed=0.14h cyclesCompleted=1
+2026-12-23T01:16:45.393Z heartbeat elapsed=0.16h cyclesCompleted=1
+2026-12-23T01:17:44.963Z --- cycle-2 begin (elapsed 0.17h) ---
+2026-12-23T01:21:33.202Z [scout] ```json
+{
+  "name": "scan_docs_drift",
+  "arguments": {
+    "additionalProperties": false,
+    "properties": {},
+    "type": "object"
+  }
+}
+```
+2026-12-23T01:21:33.216Z [scout] model requested tool scan_docs_drift as JSON text; executing via governed tool
+2026-12-23T01:21:33.296Z [tool:scan_docs_drift] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
+2026-12-23T01:22:26.940Z [clerk] ```json
+{
+  "name": "apply_safe_fixes",
+  "arguments": {}
+}
+```
+2026-12-23T01:22:26.940Z [clerk] model requested tool apply_safe_fixes as JSON text; executing via governed tool
+2026-12-23T01:22:26.942Z [tool:apply_safe_fixes] applied=0
+2026-12-23T01:22:26.942Z [clerk] completing the fix/verify pair the model started
+2026-12-23T01:22:27.001Z [tool:verify_rescan] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
+2026-12-23T01:22:27.002Z --- cycle-2 done findings=5 applied=0 remaining=5 ---
+2026-12-23T01:22:27.004Z watching: next cycle in 10 min; heartbeat every 60s
+2026-12-23T01:23:27.010Z heartbeat elapsed=0.27h cyclesCompleted=2
+2026-12-23T01:24:27.093Z heartbeat elapsed=0.28h cyclesCompleted=2
+2026-12-23T01:25:27.161Z heartbeat elapsed=0.30h cyclesCompleted=2
+2026-12-23T01:26:27.201Z heartbeat elapsed=0.32h cyclesCompleted=2
+2026-12-23T01:27:27.310Z heartbeat elapsed=0.33h cyclesCompleted=2
+2026-12-23T01:28:27.393Z heartbeat elapsed=0.35h cyclesCompleted=2
+2026-12-23T01:29:27.454Z heartbeat elapsed=0.37h cyclesCompleted=2
+2026-12-23T01:30:27.515Z heartbeat elapsed=0.38h cyclesCompleted=2
+2026-12-23T01:31:27.593Z heartbeat elapsed=0.40h cyclesCompleted=2
+2026-12-23T01:32:27.110Z --- cycle-3 begin (elapsed 0.42h) ---
+2026-12-23T01:33:07.844Z [scout] ```json
+{
+  "name": "scan_docs_drift",
+  "arguments": {
+    "additionalProperties": false,
+    "properties": {},
+    "type": "object"
+  }
+}
+```
+2026-12-23T01:33:07.849Z [scout] model requested tool scan_docs_drift as JSON text; executing via governed tool
+2026-12-23T01:33:07.859Z [tool:scan_docs_drift] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
+2026-12-23T01:33:16.727Z [clerk] ```json
+{
+  "name": "apply_safe_fixes",
+  "arguments": {}
+}
+```
+2026-12-23T01:33:16.732Z [clerk] model requested tool apply_safe_fixes as JSON text; executing via governed tool
+2026-12-23T01:33:16.734Z [clerk] completing the fix/verify pair the model started
+2026-12-23T01:33:16.734Z [tool:apply_safe_fixes] applied=0
+2026-12-23T01:33:16.746Z [tool:verify_rescan] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
+2026-12-23T01:33:16.747Z --- cycle-3 done findings=5 applied=0 remaining=5 ---
+2026-12-23T01:33:16.751Z watching: next cycle in 10 min; heartbeat every 60s
+2026-12-23T01:34:16.810Z heartbeat elapsed=0.45h cyclesCompleted=3
+2026-12-23T01:35:16.886Z heartbeat elapsed=0.46h cyclesCompleted=3
+2026-12-23T01:36:16.953Z heartbeat elapsed=0.48h cyclesCompleted=3
+2026-12-23T01:37:16.983Z heartbeat elapsed=0.50h cyclesCompleted=3
+2026-12-23T01:38:17.064Z heartbeat elapsed=0.51h cyclesCompleted=3
+2026-12-23T01:39:17.132Z heartbeat elapsed=0.53h cyclesCompleted=3
+2026-12-23T01:40:17.180Z heartbeat elapsed=0.55h cyclesCompleted=3
+2026-12-23T01:41:17.493Z heartbeat elapsed=0.56h cyclesCompleted=3
+2026-12-23T01:42:17.547Z heartbeat elapsed=0.58h cyclesCompleted=3
+2026-12-23T01:43:16.856Z --- cycle-4 begin (elapsed 0.60h) ---
+2026-12-23T01:43:28.128Z [scout] ```json
+{
+  "name": "scan_docs_drift",
+  "arguments": {}
+}
+```
+2026-12-23T01:43:28.128Z [scout] model requested tool scan_docs_drift as JSON text; executing via governed tool
+2026-12-23T01:43:28.134Z [tool:scan_docs_drift] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
+2026-12-23T01:43:32.311Z [clerk] ```json
+{
+  "name": "apply_safe_fixes",
+  "arguments": {}
+}
+```
+2026-12-23T01:43:32.311Z [clerk] model requested tool apply_safe_fixes as JSON text; executing via governed tool
+2026-12-23T01:43:32.315Z [clerk] completing the fix/verify pair the model started
+2026-12-23T01:43:32.311Z [tool:apply_safe_fixes] applied=0
+2026-12-23T01:43:32.318Z [tool:verify_rescan] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
+2026-12-23T01:43:32.319Z --- cycle-4 done findings=5 applied=0 remaining=5 ---
+2026-12-23T01:43:32.319Z watching: next cycle in 10 min; heartbeat every 60s
+2026-12-23T01:44:32.376Z heartbeat elapsed=0.62h cyclesCompleted=4
+2026-12-23T01:45:32.436Z heartbeat elapsed=0.64h cyclesCompleted=4
+2026-12-23T01:48:46.288Z === Night Clerk shift RESUMED from checkpoint ===
+2026-12-23T01:48:46.297Z target=/home/hatch/workspace/night-shift/sample-app model=qwen2.5-coder-1.5b-instruct endpoint=http://127.0.0.1:8080/v1 cycleMinutes=10 totalHours=6.2
+2026-12-23T01:48:46.297Z checkpoint completedSteps=4 startedAt=2026-12-23T01:07:26.376Z
+2026-12-23T01:48:46.317Z --- cycle-5 begin (elapsed 0.69h) ---
+2026-12-23T01:49:40.602Z [scout] model requested tool scan_docs_drift as JSON text; executing via governed tool
+2026-12-23T01:49:40.528Z [scout] ```json
+{
+  "name": "scan_docs_drift",
+  "arguments": {}
+}
+```
+2026-12-23T01:49:40.759Z [tool:scan_docs_drift] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
+2026-12-23T01:50:36.387Z [clerk] ```json
+{
+  "name": "apply_safe_fixes",
+  "arguments": {}
+}
+```
+2026-12-23T01:50:36.392Z [tool:apply_safe_fixes] applied=0
+2026-12-23T01:50:36.392Z [clerk] completing the fix/verify pair the model started
+2026-12-23T01:50:36.391Z [clerk] model requested tool apply_safe_fixes as JSON text; executing via governed tool
+2026-12-23T01:50:36.400Z [tool:verify_rescan] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
+2026-12-23T01:50:36.401Z --- cycle-5 done findings=5 applied=0 remaining=5 ---
+2026-12-23T01:50:36.403Z watching: next cycle in 10 min; heartbeat every 60s
+2026-12-23T01:51:36.504Z heartbeat elapsed=0.74h cyclesCompleted=5
+2026-12-23T01:52:36.671Z heartbeat elapsed=0.75h cyclesCompleted=5
+2026-12-23T01:53:40.271Z heartbeat elapsed=0.77h cyclesCompleted=5
+2026-12-23T01:54:40.372Z heartbeat elapsed=0.79h cyclesCompleted=5
+2026-12-23T01:55:40.882Z heartbeat elapsed=0.80h cyclesCompleted=5
+2026-12-23T01:56:41.176Z heartbeat elapsed=0.82h cyclesCompleted=5
+2026-12-23T01:57:41.326Z heartbeat elapsed=0.84h cyclesCompleted=5
+2026-12-23T01:58:41.575Z heartbeat elapsed=0.85h cyclesCompleted=5
+2026-12-23T01:59:41.671Z heartbeat elapsed=0.87h cyclesCompleted=5
+2026-12-23T02:00:36.494Z --- cycle-6 begin (elapsed 0.89h) ---
+2026-12-23T02:01:13.085Z [scout] ```json
+{
+  "name": "scan_docs_drift",
+  "arguments": {}
+}
+```
+2026-12-23T02:01:13.091Z [scout] model requested tool scan_docs_drift as JSON text; executing via governed tool
+2026-12-23T02:01:13.108Z [tool:scan_docs_drift] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
+2026-12-23T02:01:47.776Z [clerk] ```json
+{
+  "name": "apply_safe_fixes",
+  "arguments": {}
+}
+```
+2026-12-23T02:01:47.778Z [clerk] model requested tool apply_safe_fixes as JSON text; executing via governed tool
+2026-12-23T02:01:47.778Z [tool:apply_safe_fixes] applied=0
+2026-12-23T02:01:47.778Z [clerk] completing the fix/verify pair the model started
+2026-12-23T02:01:47.795Z [tool:verify_rescan] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
+2026-12-23T02:01:47.796Z --- cycle-6 done findings=5 applied=0 remaining=5 ---
+2026-12-23T02:01:47.811Z watching: next cycle in 10 min; heartbeat every 60s
+2026-12-23T02:05:22.332Z === Night Clerk shift RESUMED from checkpoint ===
+2026-12-23T02:05:22.384Z target=/home/hatch/workspace/night-shift/sample-app model=qwen2.5-coder-1.5b-instruct endpoint=http://127.0.0.1:8080/v1 cycleMinutes=10 totalHours=6.2
+2026-12-23T02:05:22.385Z checkpoint completedSteps=6 startedAt=2026-12-23T01:07:26.376Z
+2026-12-23T02:05:22.508Z --- cycle-7 begin (elapsed 0.97h) ---
+2026-12-23T02:23:50.985Z === Night Clerk shift RESUMED from checkpoint ===
+2026-12-23T02:23:50.993Z target=/home/hatch/workspace/night-shift/sample-app model=qwen2.5-coder-1.5b-instruct endpoint=http://127.0.0.1:8080/v1 cycleMinutes=10 totalHours=6.2
+2026-12-23T02:23:50.994Z checkpoint completedSteps=6 startedAt=2026-12-23T01:07:26.376Z
+2026-12-23T02:23:51.107Z --- cycle-7 begin (elapsed 1.27h) ---
+2026-12-23T02:26:19.418Z [scout] ```json
+{
+  "name": "scan_docs_drift",
+  "arguments": {}
+}
+```
+2026-12-23T02:26:19.486Z [scout] model requested tool scan_docs_drift as JSON text; executing via governed tool
+2026-12-23T02:26:19.689Z [tool:scan_docs_drift] {"total":5,"fixable":0,"byKind":{"broken-link":1,"todo-marker":4}}
