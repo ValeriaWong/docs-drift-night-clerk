@@ -15,8 +15,19 @@ no authentication, `TIRION_OFFLINE=1`, telemetry off).
    hackathon feedback for both tools.
 2. `sess_a8a4ae4fc6b41510` (build, 5m11s): simpler prompt (create one file).
    Same outcome: JSON text, no tool calls.
-3. Third session with an explicit native-tool-call instruction: result
-   appended below when it completes.
+3. Third session with an explicit native-tool-call instruction: the model
+   replied "done" as text, still no tool calls.
+4. `sess_c99f61eee30fc84c` (build, Qwen3-1.7B Q4_K_M single-model,
+   ctx 14336, 24m55s, $0.00): same add-a-test task. Cancelled at our
+   timeout with no tool calls and no file changes.
+5. `sess_9de6161ee4eff316` (build, Qwen3-1.7B, 11m51s, $0.00): final
+   short session, create one file. Cancelled at timeout, no tool calls,
+   no file created.
+
+Conclusion across five build sessions and two free local models
+(1.5B/1.7B): Tirion itself installs, configures and runs headless
+cleanly, but models this small do not emit native tool calls, so no
+Tirion-made edit landed. We do not claim otherwise.
 
 ## Other AI assistance disclosure
 

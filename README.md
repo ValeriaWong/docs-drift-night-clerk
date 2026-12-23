@@ -50,6 +50,9 @@ Prerequisites: Node.js 22.18+, and a free local model endpoint. Any of:
 ```bash
 # llama.cpp (what the submitted run used)
 llama-server -m qwen2.5-coder-1.5b-instruct-q4_k_m.gguf --port 8080 --jinja
+# submitted run: started on Qwen2.5-Coder-1.5B; after the host wiped the
+# model file mid-run it resumed on Qwen3-1.7B Q4_K_M (LOCAL_MODEL=qwen3-1.7b).
+# The run log shows the switch; checkpoint/resume carried the shift through.
 
 # or Ollama
 ollama pull qwen2.5-coder:1.5b && ollama serve   # then set LOCAL_MODEL_BASE_URL=http://127.0.0.1:11434/v1
