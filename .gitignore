@@ -7,3 +7,5 @@ node_modules/
 runs/checkpoint.json
 runs/console.log
 docs-tirion-run.log
+runs/llama-server*.log
+runs/console.log
